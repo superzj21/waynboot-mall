@@ -62,5 +62,5 @@ wayn:
   mobileUrl: ${MOBILE_URL:http://localhost:82}
   freightLimit: "0"  # 运费限额
   freightPrice: "0"  # 运费
-  unpaidOrderCancelDelayTime: 1 # 未支付订单超时时间
+  unpaidOrderCancelDelayTime: 30 # 未支付订单超时时间
 
