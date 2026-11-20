@@ -53,15 +53,15 @@ public class RedisLock {
      * 加锁
      *
      * @param key     key名称
-     * @param timeout 过期时间/分钟
+     * @param timeout 过期时间/秒
      * @return boolean
      */
     public boolean lock(String key, Integer timeout) {
         Integer timeoutTmp;
         if (timeout == null) {
-            timeoutTmp = DEFAULT_TIME_OUT * 1000;
+            timeoutTmp = DEFAULT_TIME_OUT ;
         } else {
-            timeoutTmp = timeout * 1000;
+            timeoutTmp = timeout;
         }
         String nanoId;
         if (stringThreadLocal.get() != null) {
@@ -82,7 +82,7 @@ public class RedisLock {
                 if (result != null && result == 2) {
                     ThreadUtil.shutdownAndAwaitTermination(scheduledExecutorService);
                 }
-            }, timeoutTmp / 3, timeoutTmp / 3, TimeUnit.MILLISECONDS);
+            }, timeoutTmp / 3, timeoutTmp / 3, TimeUnit.SECONDS);
         }
         return flag;
     }
