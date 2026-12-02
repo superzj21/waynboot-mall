@@ -14,7 +14,7 @@ public enum PayTypeEnum {
     // 支付宝h5
     ALI_H5(2, "支付宝H5"),
     // 微信jsapi
-    WX_JSAPI(3, "支付宝JSAPI"),
+    WX_JSAPI(3, "微信JSAPI"),
     EPAY_ALI(4, "易支付-支付宝"),
     EPAY_WECHAT(5, "易支付-微信"),
     // 测试支付

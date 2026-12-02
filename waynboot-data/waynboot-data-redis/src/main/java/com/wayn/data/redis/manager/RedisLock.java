@@ -82,7 +82,7 @@ public class RedisLock {
                 if (result != null && result == 2) {
                     ThreadUtil.shutdownAndAwaitTermination(scheduledExecutorService);
                 }
-            }, timeoutTmp / 3, timeoutTmp / 3, TimeUnit.SECONDS);
+            }, timeoutTmp*1000 / 3, timeoutTmp*1000 / 3, TimeUnit.MILLISECONDS);
         }
         return flag;
     }

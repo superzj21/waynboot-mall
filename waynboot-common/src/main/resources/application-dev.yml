@@ -69,7 +69,7 @@ shop:
         mch-key:
         api-v3key: "UDuLFDcmy5Eb6o0nTNZdu6ek4DDh4K8B"
         # 将v3支付证书解压放到项目resource文件夹下
-        key-path: "classpath:apiclient_cert.p12"
+        key-path:
         private-cert-path: "classpath:apiclient_cert.pem"
         private-key-path: "classpath:apiclient_key.pem"
         notify-url: http://11dc857.r9.cpolar.cn
